@@ -1,0 +1,32 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://himanshu1july2003:1july2003@cluster0.dwojxuw.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
+      database: journaldb
+      auto-index-creation: true
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: himanshu1july2003@gmail.com
+    password: tsms anme brxs lwhz
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+  redis:
+      host: redis-19271.crce182.ap-south-1-1.ec2.redns.redis-cloud.com
+      port: 19271
+      username: default
+      password: JN6U0KgyvD7JvxCfNhk8hdJSNuaQnRKs
+
+
+
+server:
+  servlet:
+    context-path: /user
+  port: 8082
+
+
+weather: ccfad8ca2e6a115575c425b05f88ca8d
